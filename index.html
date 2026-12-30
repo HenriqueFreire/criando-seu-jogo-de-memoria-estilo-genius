@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genius — Jogo de Memória</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <main class="app">
+        <header class="topbar">
+            <div class="stat-pill">
+                <span class="label">Pontos</span>
+                <strong id="score">0</strong>
+            </div>
+            <div class="stat-pill accent">
+                <span class="label">Recorde</span>
+                <strong id="best-score">0</strong>
+            </div>
+            <button type="button" id="btn-strict" class="pill-btn" aria-pressed="false" title="Se errar no modo estrito, reinicia do zero">
+                Estrito: <span>OFF</span>
+            </button>
+            <button type="button" id="btn-mute" class="icon-btn" aria-label="Alternar som" title="Som (M)">🔊</button>
+        </header>
+
+        <section class="console" aria-label="Tabuleiro do jogo Genius">
+            <div class="genius" id="genius-board">
+                <button type="button" class="pad green" data-color="0" aria-label="Verde (tecla Q ou 1)"></button>
+                <button type="button" class="pad red" data-color="1" aria-label="Vermelho (tecla W ou 2)"></button>
+                <button type="button" class="pad yellow" data-color="2" aria-label="Amarelo (tecla A ou 3)"></button>
+                <button type="button" class="pad blue" data-color="3" aria-label="Azul (tecla S ou 4)"></button>
+
+                <div class="hub">
+                    <h1 class="hub-title">GENIUS</h1>
+                    <div class="hub-level">
+                        <span>RODADA</span>
+                        <strong id="level">--</strong>
+                    </div>
+                    <p class="hub-status" id="status" aria-live="polite">Pronto para começar</p>
+                    <button type="button" id="btn-start" class="btn-start">JOGAR</button>
+                </div>
+            </div>
+        </section>
+
+        <footer class="hints">
+            <span><kbd>Q</kbd> Verde</span>
+            <span><kbd>W</kbd> Vermelho</span>
+            <span><kbd>A</kbd> Amarelo</span>
+            <span><kbd>S</kbd> Azul</span>
+            <span><kbd>M</kbd> Som</span>
+        </footer>
+    </main>
+
+    <script src="js/audio.js"></script>
+    <script src="js/game.js"></script>
+</body>
+
+</html>
